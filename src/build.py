@@ -229,6 +229,16 @@ def build():
 <div class="fav-actions"><button class="btn btn-ghost" type="button" id="fav-copy">Copy all</button><button class="ibtn" type="button" id="fav-clear">Clear list</button></div>
 </section>
 </div></section>
+<div class="wrap" style="text-align:center;margin:22px auto"><div class="adsterra-banner" style="max-width:100%;overflow:hidden;text-align:center"><p class="adsterra-label" style="font-size:.7rem;color:#8a948f;text-transform:uppercase;letter-spacing:.08em;margin:0 0 4px">Advertisement</p><script>
+  atOptions = {{
+    'key' : '121dcaf4148bff5ed8a244ed17e22e14',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {{}}
+  }};
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/121dcaf4148bff5ed8a244ed17e22e14"></script></div></div>
 <div class="wrap">{ad("mid")}</div>
 <article class="wrap narrow content" id="guide">
 {guide_html}
