@@ -208,6 +208,27 @@ def build():
 <section class="hero"><div class="wrap">
 <h1>Free Business Name Generator</h1>
 <p class="lead">Type a few words about your business and get 30+ fresh name ideas in seconds: brandable, local, playful or classic. Save your favourites and check the .com, .ie and social handles in one click.</p>
+<style>.adsterra-top-desktop{{display:block}}.adsterra-top-mobile{{display:none}}@media (max-width:759px){{.adsterra-top-desktop{{display:none}}.adsterra-top-mobile{{display:block}}}}</style>
+<div class="adsterra-top adsterra-top-desktop" style="text-align:center;margin:0 auto 18px"><div class="adsterra-banner" style="max-width:100%;overflow:hidden;text-align:center"><p class="adsterra-label" style="font-size:.7rem;color:#8a948f;text-transform:uppercase;letter-spacing:.08em;margin:0 0 4px">Advertisement</p><script>
+  atOptions = {{
+    'key' : '6fc1bae34ba817948d1bc0c555df4801',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {{}}
+  }};
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/6fc1bae34ba817948d1bc0c555df4801"></script></div></div>
+<div class="adsterra-top adsterra-top-mobile" style="text-align:center;margin:0 auto 18px"><div class="adsterra-banner" style="max-width:100%;overflow:hidden;text-align:center"><p class="adsterra-label" style="font-size:.7rem;color:#8a948f;text-transform:uppercase;letter-spacing:.08em;margin:0 0 4px">Advertisement</p><script>
+  atOptions = {{
+    'key' : 'fb2108ce7dc5fa7d9550cb41e027dcef',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {{}}
+  }};
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/fb2108ce7dc5fa7d9550cb41e027dcef"></script></div></div>
 <form class="tool" id="gen-form" role="search" aria-label="Business name generator">
 <div class="field"><label for="keywords">Keywords <span class="hint">(what you do, where, a word you love: separate with commas)</span></label>
 <input type="text" id="keywords" name="k" placeholder="e.g. plumbing, Dublin" autocomplete="off" maxlength="120" spellcheck="false"></div>
@@ -287,6 +308,16 @@ def build():
 <h1>{esc(g['title'])}</h1>
 <p class="byline">By the {SITE_NAME} team · Updated {UPDATED} · {max(1, round(words(g['body']) / 220))} min read</p>
 {body_html}
+<div class="adsterra-guide" style="text-align:center;margin:22px auto"><div class="adsterra-banner" style="max-width:100%;overflow:hidden;text-align:center"><p class="adsterra-label" style="font-size:.7rem;color:#8a948f;text-transform:uppercase;letter-spacing:.08em;margin:0 0 4px">Advertisement</p><script>
+  atOptions = {{
+    'key' : '121dcaf4148bff5ed8a244ed17e22e14',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {{}}
+  }};
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/121dcaf4148bff5ed8a244ed17e22e14"></script></div></div>
 <div class="cta"><p><strong>Need ideas now?</strong> Our free business name generator gives you 30+ names per click, with one-tap domain and social checks.</p><a class="btn btn-primary" href="/">Generate business names</a></div>
 <h2>Keep reading</h2><ul class="cards3">{rel}</ul></article>"""
         schema = [{"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["description"],
